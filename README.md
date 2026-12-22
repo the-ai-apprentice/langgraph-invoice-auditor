@@ -2,7 +2,7 @@
 
 A hybrid **LangGraph** and **Streamlit** application that automates Accounts Payable (AP) invoice-to-Purchase Order (PO) reconciliation. It combines LLM-powered structured extraction and dispute drafting with deterministic Python auditing and **Human-in-the-Loop (HITL)** escalation.
 
-![App Demo](UI.gif)
+![App Demo](UI.png)
 
 ---
 
