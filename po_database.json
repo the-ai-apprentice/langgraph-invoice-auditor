@@ -1,0 +1,216 @@
+{
+  "PO-1001": {
+    "vendor_name": "Apex Tech Supplies",
+    "items": {
+      "27-inch 4K Monitors": {
+        "quantity": 10,
+        "unit_price": 200.0
+      },
+      "Mechanical Keyboards": {
+        "quantity": 5,
+        "unit_price": 80.0
+      }
+    },
+    "approved_total": 2400.0
+  },
+  "PO-1002": {
+    "vendor_name": "CloudCore Systems",
+    "items": {
+      "Annual Server License": {
+        "quantity": 2,
+        "unit_price": 3000.0
+      }
+    },
+    "approved_total": 6000.0
+  },
+  "PO-1003": {
+    "vendor_name": "Nordic Office Ergonomics",
+    "items": {
+      "Standing Desk Pro": {
+        "quantity": 8,
+        "unit_price": 450.0
+      },
+      "Ergonomic Mesh Chair": {
+        "quantity": 8,
+        "unit_price": 320.0
+      },
+      "Cable Management Tray": {
+        "quantity": 8,
+        "unit_price": 25.0
+      }
+    },
+    "approved_total": 6360.0
+  },
+  "PO-1004": {
+    "vendor_name": "Stratos Cloud Infrastructure",
+    "items": {
+      "Dedicated GPU Compute Node (Monthly)": {
+        "quantity": 4,
+        "unit_price": 1250.0
+      },
+      "Enterprise Object Storage (10TB)": {
+        "quantity": 2,
+        "unit_price": 240.0
+      }
+    },
+    "approved_total": 5480.0
+  },
+  "PO-1005": {
+    "vendor_name": "ClearView Security Labs",
+    "items": {
+      "Annual Penetration Test": {
+        "quantity": 1,
+        "unit_price": 8500.0
+      },
+      "SOC 2 Readiness Audit": {
+        "quantity": 1,
+        "unit_price": 4200.0
+      }
+    },
+    "approved_total": 12700.0
+  },
+  "PO-1006": {
+    "vendor_name": "Metro Print & Packaging",
+    "items": {
+      "Branded Welcome Kits": {
+        "quantity": 100,
+        "unit_price": 18.5
+      },
+      "Event Roll-up Banners": {
+        "quantity": 6,
+        "unit_price": 95.0
+      }
+    },
+    "approved_total": 2420.0
+  },
+  "PO-1007": {
+    "vendor_name": "Vanguard Logistics Corp",
+    "items": {
+      "Palletized Freight Shipping (Zone B)": {
+        "quantity": 12,
+        "unit_price": 185.0
+      },
+      "Climate-Controlled Storage (Weekly)": {
+        "quantity": 4,
+        "unit_price": 310.0
+      }
+    },
+    "approved_total": 3460.0
+  },
+  "PO-1008": {
+    "vendor_name": "BrightSpark Digital Agency",
+    "items": {
+      "Q4 Paid Search Campaign Management": {
+        "quantity": 1,
+        "unit_price": 3500.0
+      },
+      "Landing Page UX Redesign": {
+        "quantity": 2,
+        "unit_price": 1400.0
+      }
+    },
+    "approved_total": 6300.0
+  },
+  "PO-1009": {
+    "vendor_name": "PulseNet Telecom",
+    "items": {
+      "10Gbps Fiber Leased Line (Monthly)": {
+        "quantity": 2,
+        "unit_price": 750.0
+      },
+      "Static IPv4 Block (/29)": {
+        "quantity": 2,
+        "unit_price": 45.0
+      }
+    },
+    "approved_total": 1590.0
+  },
+  "PO-1010": {
+    "vendor_name": "Summit Catering & Events",
+    "items": {
+      "Executive Lunch Buffet (Per Head)": {
+        "quantity": 45,
+        "unit_price": 28.0
+      },
+      "Coffee & Pastry Service": {
+        "quantity": 45,
+        "unit_price": 9.5
+      }
+    },
+    "approved_total": 1687.5
+  },
+  "PO-1011": {
+    "vendor_name": "ByteWorks Hardware Direct",
+    "items": {
+      "16-inch Developer Laptop (32GB RAM)": {
+        "quantity": 6,
+        "unit_price": 2150.0
+      },
+      "USB-C Thunderbolt Dock": {
+        "quantity": 6,
+        "unit_price": 190.0
+      },
+      "3-Year Extended Warranty": {
+        "quantity": 6,
+        "unit_price": 210.0
+      }
+    },
+    "approved_total": 15300.0
+  },
+  "PO-1012": {
+    "vendor_name": "LexisBridge Legal Advisors",
+    "items": {
+      "Vendor MSA Template Review (Hours)": {
+        "quantity": 10,
+        "unit_price": 350.0
+      },
+      "Data Processing Addendum Drafting": {
+        "quantity": 1,
+        "unit_price": 1200.0
+      }
+    },
+    "approved_total": 4700.0
+  },
+  "PO-1013": {
+    "vendor_name": "GreenLeaf Facility Services",
+    "items": {
+      "Monthly Office Janitorial Contract": {
+        "quantity": 1,
+        "unit_price": 1800.0
+      },
+      "HVAC Filter Replacement": {
+        "quantity": 4,
+        "unit_price": 115.0
+      }
+    },
+    "approved_total": 2260.0
+  },
+  "PO-1014": {
+    "vendor_name": "DataFlow Analytics SaaS",
+    "items": {
+      "Enterprise BI Seat (Annual)": {
+        "quantity": 25,
+        "unit_price": 180.0
+      },
+      "Custom API Connector Setup": {
+        "quantity": 1,
+        "unit_price": 950.0
+      }
+    },
+    "approved_total": 5450.0
+  },
+  "PO-1015": {
+    "vendor_name": "Precision Lab Instruments",
+    "items": {
+      "Digital Oscilloscope 200MHz": {
+        "quantity": 3,
+        "unit_price": 1120.0
+      },
+      "Calibration Certificate Package": {
+        "quantity": 3,
+        "unit_price": 140.0
+      }
+    },
+    "approved_total": 3780.0
+  }
+}
